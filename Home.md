@@ -1,4 +1,6 @@
 Welcome to the proba wiki!
+Edit on phone in chroem
+
 
 Treba nesto uraditi da se omoguci ulazak u kadu bez preskakanja:-
 - zameniti kadu tus kabinom
