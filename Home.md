@@ -19,3 +19,6 @@ Mi imamo MAAX klizna vrata u podrumu, a mozda su nam i kade. To je budget brand 
 Base - 600$
 Wall set - 680$
 60" Panel door - 929$
+
+![image](https://github.com/user-attachments/assets/e7092290-8178-4a64-ad77-51617d2ccc61)
+
